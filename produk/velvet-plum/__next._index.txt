@@ -1,0 +1,45 @@
+1:"$Sreact.fragment"
+:HL["/tokotaker/_next/static/chunks/3vpjqcu4ehooo.css","style"]
+2:T5d6,(function(){
+var d=document.documentElement,el=document.getElementById("intro");
+if(!el||!d.classList.contains("tk-ld"))return;
+var still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+var MIN=still?500:2200,MAX=7000,t0=performance.now(),angka=el.querySelector("[data-angka]"),kain=el.querySelectorAll("[data-kain]"),shown=0,loaded=false,done=false;
+addEventListener("load",function(){loaded=true});
+function ratio(){
+  if(loaded)return 1;
+  var im=[].slice.call(document.images).filter(function(i){return i.loading!=="lazy"&&!el.contains(i)});
+  if(!im.length)return document.readyState==="complete"?1:.5;
+  var ok=im.filter(function(i){return i.complete}).length;
+  return Math.min(.97,(ok+(document.fonts&&document.fonts.status==="loaded"?1:0))/(im.length+1));
+}
+function tick(now){
+  var t=Math.max(0,now-t0),target=Math.max(0,Math.min(t/MIN,ratio()));
+  if(t>MAX)target=1;
+  shown+=(target*100-shown)*.12;
+  if(target===1&&shown>99.4)shown=100;
+  angka.textContent=Math.floor(shown);
+  for(var k=0;k<kain.length;k++)kain[k].classList.toggle("isi",shown>=(k+1)*100/(kain.length+1));
+  if(shown<100)return requestAnimationFrame(tick);
+  if(done)return;done=true;
+  el.classList.add("selesai");
+  setTimeout(function(){
+    el.classList.add("keluar");d.classList.remove("tk-ld");
+    try{sessionStorage.setItem("tk-intro","1")}catch(e){}
+    setTimeout(function(){el.classList.remove("keluar");el.classList.add("hilang")},900);
+  },still?100:500);
+}
+requestAnimationFrame(tick);
+})()6:X
+0:{"buildId":"MP5GPq8nGVLtcYpcv7uOG","data":[{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/tokotaker/_next/static/chunks/3vpjqcu4ehooo.css","precedence":"next"}],["$","script","script-0",{"src":"/tokotaker/_next/static/chunks/2bakeutpp2rke.js","async":true}]],["$","html",null,{"lang":"en","className":"instrument_sans_5eebf5bb-module__nE4pbG__variable pacifico_99dc5f7b-module__u5MlFW__variable archivo_23339137-module__7TwXfa__variable sacramento_4aaf1ab7-module__MXIoFW__variable h-full","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(d){try{var n=(performance.getEntriesByType&&performance.getEntriesByType(\"navigation\")[0]||{}).type;if(/[?&]intro\\b/.test(location.search)||n===\"reload\"||!sessionStorage.getItem(\"tk-intro\"))d.classList.add(\"tk-ld\")}catch(e){}})(document.documentElement)"}}]}],["$","body",null,{"className":"min-h-full","children":[["$","div",null,{"id":"intro","className":"intro","role":"status","aria-label":"Loading Taker","suppressHydrationWarning":true,"children":[["$","div",null,{"className":"intro-tengah","children":[["$","div",null,{"className":"intro-logo-wadah","children":["$","span",null,{"className":"intro-logo","style":{"maskImage":"url(/tokotaker/logo-taker.svg)","WebkitMaskImage":"url(/tokotaker/logo-taker.svg)"}}]}],["$","ul",null,{"className":"intro-kain","aria-hidden":true,"children":[["$","li","dottie",{"data-kain":true,"style":{"backgroundImage":"url(/tokotaker/3d/kain-dottie.webp)"}}],["$","li","martha",{"data-kain":true,"style":{"backgroundImage":"url(/tokotaker/3d/kain-martha.webp)"}}],["$","li","mabel",{"data-kain":true,"style":{"backgroundImage":"url(/tokotaker/3d/kain-mabel.webp)"}}],["$","li","penny",{"data-kain":true,"style":{"backgroundImage":"url(/tokotaker/3d/kain-penny.webp)"}}],["$","li","betty",{"data-kain":true,"style":{"backgroundImage":"url(/tokotaker/3d/kain-betty.webp)"}}],["$","li","maggie",{"data-kain":true,"style":{"backgroundImage":"url(/tokotaker/3d/kain-maggie.webp)"}}],["$","li","ruth",{"data-kain":true,"style":{"backgroundImage":"url(/tokotaker/3d/kain-ruth.webp)"}}]]}]]}],["$","p",null,{"className":"intro-angka","aria-hidden":true,"children":[["$","span",null,{"data-angka":true,"suppressHydrationWarning":true,"children":"0"}],["$","span",null,{"className":"intro-persen","children":"%"}]]}],["$","p",null,{"className":"intro-sambung t-sambung","aria-hidden":true,"children":"Not your grandma’s bag"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]]}],"$L3","$L4"]}]]}]]}],"isPartial":"$@5","staleTime":"$6","varyParams":null}],"isUpgradeableISRFallback":false,"a":"$@7","rootVaryParams":null,"needsRuntimeRequest":"$@8"}
+9:I[12004,["/tokotaker/_next/static/chunks/2bakeutpp2rke.js"],"PenyediaBahasa"]
+a:"$Sreact.view_transition"
+b:I[39756,["/tokotaker/_next/static/chunks/2bakeutpp2rke.js"],"default"]
+c:I[37457,["/tokotaker/_next/static/chunks/2bakeutpp2rke.js"],"default"]
+3:["$","a",null,{"href":"#isi","className":"t-kecil fixed left-3 top-3 z-[60] -translate-y-20 rounded-full bg-logo-tinta px-4 py-2 text-white focus:translate-y-0","children":"Skip to content"}]
+4:["$","$L9",null,{"children":["$","$a",null,{"default":"halaman","children":["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]
+6:300
+8:true
+6:C
+7:0
+5:"$undefined"
