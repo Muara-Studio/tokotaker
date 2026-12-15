@@ -1,6 +1,6 @@
-:HL["/tokotaker/_next/static/chunks/1qxe6-a7ynl-b.css","style"]
+:HL["/tokotaker/_next/static/chunks/1xdc0to5folfr.css","style"]
 :HL["/tokotaker/_next/static/media/21ca8f3f56c22ca2-s.p.1cp9-4nby68jc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/tokotaker/_next/static/media/6e57f7ddb1f455cd-s.p.3_35t1map2ofm.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/tokotaker/_next/static/media/a624dffa201843ff-s.p.2xocl9mu6olar.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/tokotaker/_next/static/media/f06bf9da926bae75-s.p.2874ccu1_u7jf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"produk","param":null,"prefetchHints":4192,"slots":{"children":{"name":"id","param":{"type":"d","key":"honey-moss","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"rND_5940XWdVTpT0pj0hD"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"produk","param":null,"prefetchHints":4192,"slots":{"children":{"name":"id","param":{"type":"d","key":"honey-moss","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"86b-PFaITu-1NMuKVinub"}
