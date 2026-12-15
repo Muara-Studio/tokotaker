@@ -1,0 +1,12 @@
+{
+ "note": "Swap the image of material 'kain' (repeat wrapping; 1 texture = 10 cm of fabric, UVs already in that scale) and set material 'logo' baseColor. White logo on dark motifs, navy on light ones.",
+ "motifs": {
+  "dottie": {"texture": "kain-dottie.webp", "logo": "#ffffff"},
+  "betty":  {"texture": "kain-betty.webp",  "logo": "#1e2a4a"},
+  "maggie": {"texture": "kain-maggie.webp", "logo": "#ffffff"},
+  "ruth":   {"texture": "kain-ruth.webp",   "logo": "#ffffff"},
+  "penny":  {"texture": "kain-penny.webp",  "logo": "#1e2a4a"},
+  "mabel":  {"texture": "kain-mabel.webp",  "logo": "#ffffff"},
+  "martha": {"texture": "kain-martha.webp", "logo": "#1e2a4a"}
+ }
+}
